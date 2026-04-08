@@ -1,0 +1,12 @@
+{
+  "data": "knowledge_bench_public.csv",
+  "model_dir": "artifacts_neuroflex_v2",
+  "lexical_weight": 0.1,
+  "semantic_weight": 0.1,
+  "qwen_weight": 0.3,
+  "gigachat_weight": 0.5,
+  "gray_zone_margin": 0.12,
+  "retrieval_top_k": 5,
+  "multisample_samples": 0,
+  "decision_mode": "meta"
+}

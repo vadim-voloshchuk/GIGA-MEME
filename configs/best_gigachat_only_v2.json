@@ -1,0 +1,9 @@
+{
+  "data": "knowledge_bench_public.csv",
+  "model_dir": "artifacts_gigachat_only_v2",
+  "lexical_weight": 0.0,
+  "semantic_weight": 0.0,
+  "qwen_weight": 0.0,
+  "gigachat_weight": 1.0,
+  "decision_mode": "gigachat"
+}

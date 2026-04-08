@@ -1,0 +1,54 @@
+{
+  "task": "Guardian of Truth factual hallucination detection",
+  "metric": "PR-AUC",
+  "experiments": [
+    {
+      "id": "lexical_semantic_baseline",
+      "label": "Lexical + Semantic",
+      "ensemble_mean_ap": 0.6397,
+      "notes": "TF-IDF plus multilingual sentence embeddings"
+    },
+    {
+      "id": "qwen_ensemble",
+      "label": "Qwen Ensemble",
+      "ensemble_mean_ap": 0.6777,
+      "qwen_mean_ap": 0.6558,
+      "notes": "Adds Qwen3 uncertainty and hidden-state signals"
+    },
+    {
+      "id": "neuroflex_v1",
+      "label": "NeuroFlex v1",
+      "ensemble_mean_ap": 0.76197,
+      "gigachat_mean_ap": 0.75025,
+      "notes": "Lexical, semantic, Qwen, and GigaChat ensemble"
+    },
+    {
+      "id": "neuroflex_v2_meta",
+      "label": "NeuroFlex v2 Meta",
+      "ensemble_mean_ap": 0.7469664941261264,
+      "specialist_mean_ap": 0.7466462874916721,
+      "prompt_risk_mean_ap": 0.6388863265292621,
+      "retrieval_mean_ap": 0.5800259961615929,
+      "gigachat_mean_ap": 0.8028956324563685,
+      "notes": "Adds type specialists, retrieval verifier, prompt-risk, and structured representation features"
+    },
+    {
+      "id": "gigachat_only_v2",
+      "label": "Gigachat Only v2",
+      "ensemble_mean_ap": 0.8028956324563685,
+      "gigachat_mean_ap": 0.8028956324563685,
+      "notes": "Best validated public mode using decision_mode=gigachat"
+    }
+  ],
+  "best_public_run": {
+    "id": "gigachat_only_v2",
+    "ensemble_mean_ap": 0.8028956324563685,
+    "decision_mode": "gigachat",
+    "weights": {
+      "lexical": 0.0,
+      "semantic": 0.0,
+      "qwen": 0.0,
+      "gigachat": 1.0
+    }
+  }
+}

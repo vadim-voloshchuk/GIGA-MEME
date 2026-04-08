@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.venv/
+artifacts/
+*.joblib
+*.npz
+scored_*.csv
+*.log
+* (2).ipynb
+* (2).csv

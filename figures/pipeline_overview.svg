@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="540" viewBox="0 0 1400 540">
+  <rect width="1400" height="540" fill="#f7f4ee"/>
+  <text x="60" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1f1f1f">NeuroFlex Research Pipeline</text>
+  <text x="60" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#4e4a44">Factual hallucination detection for short-form QA</text>
+
+  <rect x="60" y="150" rx="18" ry="18" width="190" height="120" fill="#d9e6f2" stroke="#264653" stroke-width="2"/>
+  <text x="85" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1f1f1f">Input Pair</text>
+  <text x="85" y="228" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">prompt</text>
+  <text x="85" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">model_answer</text>
+
+  <rect x="310" y="105" rx="18" ry="18" width="250" height="210" fill="#f4d6c6" stroke="#7f5539" stroke-width="2"/>
+  <text x="335" y="145" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1f1f1f">Base Experts</text>
+  <text x="335" y="180" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">lexical TF-IDF</text>
+  <text x="335" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">semantic embeddings</text>
+  <text x="335" y="230" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">Qwen uncertainty probes</text>
+  <text x="335" y="255" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">GigaChat white-box probes</text>
+  <text x="335" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">prompt-risk features</text>
+
+  <rect x="620" y="150" rx="18" ry="18" width="220" height="120" fill="#dcead8" stroke="#2a9d8f" stroke-width="2"/>
+  <text x="645" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1f1f1f">Type Router</text>
+  <text x="645" y="223" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1f1f1f">year/date, number, person,</text>
+  <text x="645" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1f1f1f">location, definition/open</text>
+
+  <rect x="900" y="95" rx="18" ry="18" width="250" height="230" fill="#f2e6b8" stroke="#8d6e00" stroke-width="2"/>
+  <text x="925" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1f1f1f">Decision Layer</text>
+  <text x="925" y="170" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">meta specialists</text>
+  <text x="925" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">weighted-base fallback</text>
+  <text x="925" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">direct GigaChat mode</text>
+  <text x="925" y="255" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">gray-zone retrieval</text>
+  <text x="925" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f1f1f">optional multisample uncertainty</text>
+
+  <rect x="1210" y="150" rx="18" ry="18" width="150" height="120" fill="#d7d3f0" stroke="#5a4e8a" stroke-width="2"/>
+  <text x="1232" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1f1f1f">Output</text>
+  <text x="1232" y="223" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1f1f1f">hallucination</text>
+  <text x="1232" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1f1f1f">probability</text>
+
+  <line x1="250" y1="210" x2="310" y2="210" stroke="#1f1f1f" stroke-width="3"/>
+  <polygon points="310,210 296,202 296,218" fill="#1f1f1f"/>
+
+  <line x1="560" y1="210" x2="620" y2="210" stroke="#1f1f1f" stroke-width="3"/>
+  <polygon points="620,210 606,202 606,218" fill="#1f1f1f"/>
+
+  <line x1="840" y1="210" x2="900" y2="210" stroke="#1f1f1f" stroke-width="3"/>
+  <polygon points="900,210 886,202 886,218" fill="#1f1f1f"/>
+
+  <line x1="1150" y1="210" x2="1210" y2="210" stroke="#1f1f1f" stroke-width="3"/>
+  <polygon points="1210,210 1196,202 1196,218" fill="#1f1f1f"/>
+
+  <text x="60" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1f1f1f">Current empirical conclusion</text>
+  <text x="60" y="455" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f1f1f">The strongest validated public configuration bypasses the meta layer and uses the direct</text>
+  <text x="60" y="480" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f1f1f">GigaChat white-box score as the final decision signal.</text>
+</svg>

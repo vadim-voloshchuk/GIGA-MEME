@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "NeuroFlex RnD"
+message: "If you use this repository, cite the repository name and the benchmark setup described in the documentation."
+type: software
+authors:
+  - family-names: "OpenAI Codex"
+    given-names: "Research Workspace"
+repository-code: "local-workspace"
+abstract: "Research repository for factual hallucination detection in LLM-generated short answers."
